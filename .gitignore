@@ -1,0 +1,22 @@
+# Ignore environment file
+.env
+
+# Ignore output directory (e.g., generated files)
+output/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment folder
+.venv/
+venv/
+env/
+
+# Ignore user data
+data/
+
+# Ignore IDE specific files
+.idea/

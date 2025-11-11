@@ -1,0 +1,18 @@
+azure-ai-documentintelligence==1.0.2
+azure-search-documents==11.6.0b1
+langchain==0.3.27
+openai==2.0.0
+PyPDF2==3.0.1
+python-dotenv==1.1.1
+streamlit==1.50.0
+
+# for local embedding model from HuggingFace
+langchain-community==0.3.30
+langchain-huggingface==0.3.1
+sentence-transformers==5.1.1
+
+requests>=2.31
+pymupdf>=1.24
+transformers>=4.41
+torch
+tiktoken
